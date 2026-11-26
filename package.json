@@ -1,0 +1,11 @@
+{
+  "name": "osbs",
+  "version": "1.0.0",
+  "description": "Online Sports Booking System: user portal, admin console, REST API and SQLite database",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test test/api.test.js"
+  }
+}

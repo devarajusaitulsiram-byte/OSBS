@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local database
+osbs.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Build files
+dist/
+build/
